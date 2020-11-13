@@ -41,6 +41,7 @@ MAC users may need to type **sudo CD** and then drag folder.
 
 ### Overview
 Here you can see some of the url's what they do without having to leave the admin page. One thing we use is **5min countdown** overlay over our digital signage system. Here you can see that /countdown is an alpha webpage when not 5,4,3,2,1 min before Start Time.
+The buttons "Reload 5min" & 1-5min & "Alpha" is for /countdown. It forces the messeages to be displayed. Reload 5min should make the picure correct.
 
 # How /countdown should work.
 This url is used for when having a digital signage system in your theater. This url is transparent until 5 min before Start Time. Then it displays a 5 min text and then 4,3,2,1 min text and becomes transparent again at Start Time. One know issue is that offsetTime doesn't always happen here. There are buttons on /admin #Overview tab that you could try use to force it to different times. Relead 5min should fix a problem if the alpha layer does not trigger correctly.

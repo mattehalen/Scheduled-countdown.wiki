@@ -28,6 +28,9 @@ MAC users may need to type **sudo CD** and then drag folder.
 4. Cue column tells the app if cuetime should be displayed where cuetime countdown is shown. When true (BLUE) cue-countdown will be displayed on bottom of /admin page and  /foh
 5. 5min column tells the app to use 5min countdowns on /countdown url (more info coming on /countdown)
 6. Delete button should delete selected row and reload the page. (KNOW BUG HERE) Sometimes the delete button doesn't reload the page. Please send info on what browser to me on FB or use Issues here on github.
+7. Add Row should add a new row with "New row added - 12:00" and also reload the page.
+8. **Load from Backup** should load a backup file. you could test this by adding rows and then use **Load from Backup**
+9. **Save to Backup** should save what's currently is on the web pages table to the backup file.
 
 
 

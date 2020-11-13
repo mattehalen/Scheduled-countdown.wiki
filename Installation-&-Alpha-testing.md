@@ -38,8 +38,12 @@ MAC users may need to type **sudo CD** and then drag folder.
 1. Adjust time is adjusting the countdown time with 1 min increments.
 2. Only things working on the table to the left is offsetTime & useMIDI_ProgramChange.
 3. useMIDI_ProgramChange is true if 1 and false if 0. If true (1) you trigger countdowns with Program Change commands. Not yet fully implemented!
-### Overview
 
+### Overview
+Here you can see some of the url's what they do without having to leave the admin page. One thing we use is **5min countdown** overlay over our digital signage system. Here you can see that /countdown is an alpha webpage when not 5,4,3,2,1 min before Start Time.
+
+# How /countdown should work.
+This url is used for when having a digital signage system in your theater. This url is transparent until 5 min before Start Time. Then it displays a 5 min text and then 4,3,2,1 min text and becomes transparent again at Start Time.
 
 
 

@@ -11,19 +11,28 @@ MAC users may need to type **sudo CD** and then drag folder.
 * Open browser and go to 127.0.0.1:3000/ipsettings and chose ip address or press “SET 127.0.0.1”
 * Then go to your entered ipadress:3000/admin for setting up **titles **and the main website is just ipadress:3000/
 
-urls that you can test
-/admin
-/foh
-/stage
-/countdown
-/watch
-/mathias (timecode cuelist test)
+## URL's you can test
+* /admin
+* /foh
+* /stage
+* /countdown
+* /watch
+* /mathias
 
 
-# How it should work /admin.
+# How /admin should work.
+### schedule tab
 1. Blue sliders on the weekdays selects which days the countdown is happening on
-2. The **Start Time** column tells the app what times it should countdown to. The countdown will start 7min before **Start Time** and count up 3min
-3. 
+2. The **Start Time** column tells the app what times it should countdown to. The countdown will start 7min before **Start Time** and count up 2min
+3. The **Title** is the text being displayed during the countdown together with the countdown clock
+4. Cue column tells the app if cuetime should be displayed where cuetime countdown is shown. When true (BLUE) cue-countdown will be displayed on bottom of /admin page and  /foh
+5. 5min column tells the app to use 5min countdowns on /countdown url (more info coming on /countdown)
+6. Delete button should delete selected row and reload the page. (KNOW BUG HERE) Sometimes the delete button doesn't reload the page. Please send info on what browser to me on FB or use Issues here on github.
+
+
+
+
+
 
 # Things to test Alpha tester V1
 1. Could you install it properly?

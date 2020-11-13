@@ -31,6 +31,7 @@ MAC users may need to type **sudo CD** and then drag folder.
 7. Add Row should add a new row with "New row added - 12:00" and also reload the page.
 8. **Load from Backup** should load a backup file. you could test this by adding rows and then use **Load from Backup**
 9. **Save to Backup** should save what's currently is on the web pages table to the backup file.
+10. The big **Save** button at top should save the list and resort it so the **Start Times** goes in order. It should also reload the page.
 
 
 

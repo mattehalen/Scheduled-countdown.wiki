@@ -61,6 +61,11 @@ Very early version of a Cuelist idea. So far only Opening tab is working.
 This url listens to incoming timecode and overlays a red bar when 3sec before Timecode. You can eather type your timecode in manully or use Capture TC.
 Press Button "Hide Rows ON/OFF" for not hiding rows.
 
-# Things to test Alpha tester V1
-1. Could you install it properly?
-2. 
+
+
+
+
+
+> SETUP MIDI TIMECODE Comming soon...
+
+

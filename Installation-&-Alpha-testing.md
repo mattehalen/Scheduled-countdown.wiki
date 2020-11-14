@@ -56,7 +56,10 @@ Stage is the same as YOURIP:3000 with one exception. At the top left corner you 
 watch is the same as YOURIP:3000 but focuses on working on Apple Watches and android watches. To get it to send the link to your phone and then open the url from your watch. Working on a apple watch native app for sending vibrations on 5,4,3,2,1 min countdown. NOT THERE YET
  
 # How /mathias should work.
+Very early version of a Cuelist idea. So far only Opening tab is working.
 
+This url listens to incoming timecode and overlays a red bar when 3sec before Timecode. You can eather type your timecode in manully or use Capture TC.
+Press Button "Hide Rows ON/OFF" for not hiding rows.
 
 # Things to test Alpha tester V1
 1. Could you install it properly?
